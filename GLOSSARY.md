@@ -92,8 +92,6 @@ A clickable element that fires an action when the user presses it. Built on `~/c
 **Component**:
 A React function that returns JSX.
 
-**cwd**:
-The directory the dev server was started from. Paths in `scripts/` resolve from here.
 
 **Loader**:
 The React Router function that fetches a route's data on the server before the page renders.
