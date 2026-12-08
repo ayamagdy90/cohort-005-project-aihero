@@ -258,7 +258,11 @@ describe("the refund offer on the course page", () => {
 });
 
 describe("approving a Refund Request", () => {
+<<<<<<< HEAD
   it("removes the buyer's Enrollment but keeps their progress", () => {
+=======
+  it("removes the buyer's place on the course but keeps their progress", () => {
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
     const purchase = buyForSelf(base.user.id);
     db.insert(schema.lessonProgress)
       .values({
@@ -293,10 +297,17 @@ describe("approving a Refund Request", () => {
     });
   });
 
+<<<<<<< HEAD
   it("keeps the buyer's Enrollment if they also hold a Claimed Seat for the course", () => {
     const priya = addLearner("Priya");
     const { seats } = buySeats(priya.id, 2);
     // Liam claims a Seat first, so his Enrollment came from it.
+=======
+  it("keeps the buyer's place if they also hold a Claimed Seat for the course", () => {
+    const priya = addLearner("Priya");
+    const { seats } = buySeats(priya.id, 2);
+    // Liam claims a Seat first, so his place on the course came from it.
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
     claimSeat(seats[0].id, base.user.id);
     const purchase = db
       .insert(schema.purchases)
@@ -380,7 +391,11 @@ describe("declining a Refund Request", () => {
     });
   });
 
+<<<<<<< HEAD
   it("keeps the buyer's Enrollment and lets them raise a new Refund Request", () => {
+=======
+  it("keeps the buyer's place and lets them raise a new Refund Request", () => {
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
     const purchase = buyForSelf(base.user.id);
     const id = raise(purchase.id, base.user.id);
 

@@ -43,7 +43,11 @@ function getCourseEnrolledStudents(courseId: number) {
     .all();
 }
 
+<<<<<<< HEAD
 // Students who lost their Enrollment keep their progress, so they still show
+=======
+// Learners whose place was taken away keep their progress, so they still show
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 // on the roster. They have no Enrollment, so their purchase date stands in.
 function getCourseLapsedStudents(courseId: number, enrolledUserIds: number[]) {
   const lessonIds = getCourseLessonIds(courseId);

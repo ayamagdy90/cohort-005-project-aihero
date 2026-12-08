@@ -7,7 +7,10 @@ import { courses, purchases } from "~/db/schema";
 import { eq } from "drizzle-orm";
 import { parseFormData, parseParams } from "~/lib/validation";
 import { raiseRefundRequest } from "~/lib/refunds.server";
+<<<<<<< HEAD
 import { sendEmail } from "~/lib/mailer.server";
+=======
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 
 const refundParamsSchema = z.object({
   slug: z.string().min(1),
@@ -72,7 +75,13 @@ export async function action({ params, request }: Route.ActionArgs) {
     throw data(result.error, { status: result.status });
   }
 
+<<<<<<< HEAD
   await sendEmail(result.email);
+=======
+  console.log(
+    `[email] to=${result.email.to} subject=${result.email.subject}\n${result.email.body}`
+  );
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 
   return redirect(result.kind === "team_licence" ? "/team" : "/settings");
 }

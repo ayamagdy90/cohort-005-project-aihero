@@ -21,7 +21,10 @@ import {
   type RefundRequestForReview,
 } from "~/lib/refunds.server";
 import { RULE_BREAK_LABELS } from "~/lib/refund-rules";
+<<<<<<< HEAD
 import { sendEmail } from "~/lib/mailer.server";
+=======
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 
 const refundFilterSchema = z
   .nativeEnum(RefundStatus)
@@ -127,7 +130,13 @@ export async function action({ request }: Route.ActionArgs) {
     return data({ error: result.error }, { status: result.status });
   }
 
+<<<<<<< HEAD
   await sendEmail(result.email);
+=======
+  console.log(
+    `[email] to=${result.email.to} subject=${result.email.subject}\n${result.email.body}`
+  );
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 
   return {
     success: true,

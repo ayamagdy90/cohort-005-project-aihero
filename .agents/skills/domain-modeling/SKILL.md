@@ -9,7 +9,11 @@ Actively build and sharpen the project's domain model as you design. This is the
 
 ## File structure
 
+<<<<<<< HEAD
 Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
+=======
+Most repos have a single context:
+>>>>>>> 3fbf12327211607498eedc73306a7fdf1a0199bc
 
 ```
 /
